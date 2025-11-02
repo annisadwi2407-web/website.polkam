@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///C:/Users/MS-I/Desktop/project.polkam/index.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politeknik Kampar - Portal Informasi Resmi</title>
+    <script src="./Politeknik Kampar - Portal Informasi Resmi_files/saved_resource"></script>
+    <link href="./Politeknik Kampar - Portal Informasi Resmi_files/css2" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FFC107 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="60" height="60" xmlns="http://www.w3.org/2000/svg"><circle cx="30" cy="30" r="1.5" fill="rgba(255,255,255,0.15)"/></svg>');
+            animation: float 25s infinite linear;
+        }
+        
+        @keyframes float {
+            from { transform: translateY(0); }
+            to { transform: translateY(-60px); }
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px rgba(255, 107, 53, 0.3);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease-out forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        nav a {
+            position: relative;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+            transition: width 0.3s ease;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .info-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .info-icon:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 40px;
+            border-left: 3px solid #FF6B35;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            width: 14px;
+            height: 14px;
+            background: #FF6B35;
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px #fff, 0 0 0 6px #FF6B35;
+        }
+        
+        .prodi-badge {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(247, 147, 30, 0.1) 100%);
+            border: 2px solid #FF6B35;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.right-4{right:1rem}.top-0{top:0px}.top-4{top:1rem}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-1{margin-top:0.25rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-14{height:3.5rem}.h-56{height:14rem}.h-6{height:1.5rem}.h-64{height:16rem}.h-7{height:1.75rem}.h-full{height:100%}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-auto{width:auto}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.flex-shrink-0{flex-shrink:0}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.border-2{border-width:2px}.border-t{border-top-width:1px}.border-orange-100{--tw-border-opacity:1;border-color:rgb(255 237 213 / var(--tw-border-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-blue-500{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gray-50{--tw-gradient-from:#f9fafb var(--tw-gradient-from-position);--tw-gradient-to:rgb(249 250 251 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gray-600{--tw-gradient-from:#4b5563 var(--tw-gradient-from-position);--tw-gradient-to:rgb(75 85 99 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-500{--tw-gradient-from:#22c55e var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 197 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-orange-50{--tw-gradient-from:#fff7ed var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 247 237 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-gray-800{--tw-gradient-to:#1f2937 var(--tw-gradient-to-position)}.to-orange-50{--tw-gradient-to:#fff7ed var(--tw-gradient-to-position)}.to-purple-600{--tw-gradient-to:#9333ea var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.to-yellow-50{--tw-gradient-to:#fefce8 var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-3{padding:0.75rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-20{padding-bottom:5rem}.pt-32{padding-top:8rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-orange-700{--tw-text-opacity:1;color:rgb(194 65 12 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-80{opacity:0.8}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-orange-50:hover{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.hover\:text-orange-600:hover{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-6xl{font-size:3.75rem;line-height:1}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}</style></head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header id="header" class="bg-white shadow-lg fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <img src="logo_polkam_no_background7.png" alt="Logo Politeknik Kampar" class="h-14 w-auto floating">
+                </div>
+                <div>
+                    <span class="text-2xl font-bold gradient-text">Politeknik Kampar</span>
+                    <p class="text-xs text-gray-600 font-medium">Portal Informasi Resmi</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#beranda" class="text-gray-700 hover:text-orange-600 font-semibold transition-all">Beranda</a>
+                <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#profil" class="text-gray-700 hover:text-orange-600 font-semibold transition-all">Profil</a>
+                <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#akademik" class="text-gray-700 hover:text-orange-600 font-semibold transition-all">Akademik</a>
+                <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#pendaftaran" class="text-gray-700 hover:text-orange-600 font-semibold transition-all">Pendaftaran</a>
+                <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#kontak" class="text-gray-700 hover:text-orange-600 font-semibold transition-all">Kontak</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#beranda" class="block px-6 py-3 text-gray-700 hover:bg-orange-50 transition">Beranda</a>
+            <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#profil" class="block px-6 py-3 text-gray-700 hover:bg-orange-50 transition">Profil</a>
+            <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#akademik" class="block px-6 py-3 text-gray-700 hover:bg-orange-50 transition">Akademik</a>
+            <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#pendaftaran" class="block px-6 py-3 text-gray-700 hover:bg-orange-50 transition">Pendaftaran</a>
+            <a href="file:///C:/Users/MS-I/Desktop/project.polkam/index.html#kontak" class="block px-6 py-3 text-gray-700 hover:bg-orange-50 transition">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-gradient text-white pt-32 pb-20 relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-12 fade-in">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">
+                    Politeknik Kampar
+                </h1>
+                <p class="text-2xl md:text-3xl font-bold mb-4">
+                    Unggul, Inovatif, Terkemuka
+                </p>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+                    Lembaga Pendidikan Vokasi yang Menghasilkan Lulusan Berkualitas dan Siap Kerja di Kabupaten Kampar, Riau
+                </p>
+            </div>
+            <center><div class="fade-in" style="animation-delay: 0.3s">
+                <img src="logo_polkam_no_background7.png">
+            </div>
+            </center>
+        </div>
+    </section>
+
+    <!-- Quick Info -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D2</div>
+                    <p class="text-gray-700 font-semibold">Pengolahan Kelapa Sawit</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D3</div>
+                    <p class="text-gray-700 font-semibold">Pengolahan Sawit</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D3</div>
+                    <p class="text-gray-700 font-semibold">Teknik Informatikan</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D3</div>
+                    <p class="text-gray-700 font-semibold">Perawatan dan Perbaikan Mesin</p>
+                </div>
+                 <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D4</div>
+                    <p class="text-gray-700 font-semibold">Pengolaan Perkebunan</p>
+                </div>
+                 <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D4</div>
+                    <p class="text-gray-700 font-semibold">Manajemen Agribisnis</p>
+                </div>
+                 <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D4</div>
+                    <p class="text-gray-700 font-semibold">Teknologi Rekayasa Logistik</p>
+                </div>
+                 <div class="text-center p-6 bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl shadow-md">
+                    <div class="text-4xl font-bold text-orange-600 mb-2">D4</div>
+                    <p class="text-gray-700 font-semibold">Administrasi Bisnis Internasional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil Section -->
+    <section id="profil" class="py-20 bg-gradient-to-br from-gray-50 to-orange-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">
+                <span class="gradient-text">Profil Politeknik Kampar</span>
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <img src="polkam.jpeg" alt="Gedung Politeknik Kampar" class="rounded-2xl shadow-2xl w-full">
+                </div>
+                <div class="fade-in" style="animation-delay: 0.2s">
+                    <div class="bg-white p-8 rounded-2xl shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4 text-orange-600">Tentang Kami</h3>
+                        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                            Politeknik Kampar merupakan salah satu Perguruan Tinggi bidang sawit yang menyelenggarakan pendidikan vokasi di Indonesia. Politeknik Kampar menyediakan Program Studi yang mengarah ke Industri Kelapa Sawit mulai dari hilir hingga ke hulu dan berkomitmen menyediakan SDM kelapa sawit yang professional dan kompeten. Tahun 2022 Politeknik Kampar telah masuk kedalam 34 Perguruan Tinggi Vokasi Se-Indonesia dalam Kategori Klaster Utama.
+                        </p>
+                        
+                        <h3 class="text-2xl font-bold mb-4 text-orange-600">Visi</h3>
+                        <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                            Terwujudnya Program Studi Administrasi Bisnis Internasional yang Unggul, Inovatif, dan Terkemuka Berbasis Teknologi Terapan pada Tahun 2032
+                        </p>
+                        
+                        <h3 class="text-2xl font-bold mb-4 text-orange-600">Misi</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-6 h-6 text-green-500 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Menyelenggarakan pendidikan vokasi berbasis praktik untuk menghasilkan lulusan kompeten, adaptif, beretika, dan siap bersaing global.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-6 h-6 text-green-500 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Mengembangkan kurikulum sesuai kebutuhan industri dan tren Administrasi bisnis internasional dengan dukungan teknologi digital, inovasi, dan kewirausahaan.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-6 h-6 text-green-500 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Melaksanakan penelitian terapan dan pengabdian masyarakat yang mendukung pengembangan ilmu, potensi daerah, UMKM, dan kesejahteraan masyarakat.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-6 h-6 text-green-500 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Membangun jejaring kerja sama nasional maupun internasional guna meningkatkan mutu pendidikan dan daya saing lulusan.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Akademik Section -->
+    <section id="akademik" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">
+                <span class="gradient-text">Program Studi</span>
+            </h2>
+            <p class="text-center text-gray-600 text-lg mb-12 max-w-2xl mx-auto">
+                Pilih program studi yang sesuai dengan minat dan bakat anda
+                Jangan ragu Jangan bimbang
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Teknik Informatika -->
+                <div class="card-hover bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-orange-100">
+                    <div class="relative h-56 overflow-hidden bg-gradient-to-br from-blue-500 to-purple-600">
+                        <img src="ftlabor.png" alt="Teknik Informatika" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute top-4 right-4 bg-white text-orange-600 px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                            D3
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="info-icon bg-blue-100 p-3 rounded-xl">
+                                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800">Teknik Informatika</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Program studi yang mempersiapkan mahasiswa menjadi ahli teknologi informasi, pengembangan software, dan analisis data.
+                        </p>
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-800 mb-2">Kompetensi:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Web Development</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Database</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Networking</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Programming</span>
+                            </div>
+                        </div>
+                        <div class="border-t pt-4">
+                            <p class="text-sm text-gray-600"><strong>Prospek Karir:</strong> Software Developer, Web Developer, System Analyst, IT Support</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teknik Mesin -->
+                <div class="card-hover bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-orange-100">
+                    <div class="relative h-56 overflow-hidden bg-gradient-to-br from-gray-600 to-gray-800">
+                        <img src="ftmesin.png" alt="Teknik Mesin" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute top-4 right-4 bg-white text-orange-600 px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                            D3
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="info-icon bg-gray-100 p-3 rounded-xl">
+                                <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800">Teknik Mesin</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Fokus pada desain, manufaktur, dan pemeliharaan sistem mekanik untuk industri manufaktur dan otomasi.
+                        </p>
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-800 mb-2">Kompetensi:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">CAD/CAM</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Manufaktur</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Metrologi</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Otomasi</span>
+                            </div>
+                        </div>
+                        <div class="border-t pt-4">
+                            <p class="text-sm text-gray-600"><strong>Prospek Karir:</strong> Mechanical Engineer, Production Engineer, Quality Control, Maintenance Engineer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bisnis dan Manajemen -->
+                <div class="card-hover bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-orange-100">
+                    <div class="relative h-56 overflow-hidden bg-gradient-to-br from-green-500 to-teal-600">
+                        <img src="laborabi.png" alt="Bisnis dan Manajemen" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute top-4 right-4 bg-white text-orange-600 px-4 py-2 rounded-full text-sm font-bold shadow-lg">
+                            D3
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="info-icon bg-green-100 p-3 rounded-xl">
+                                <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800">Bisnis &amp; Manajemen</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Mengembangkan keterampilan kepemimpinan, manajemen sumber daya, dan strategi bisnis untuk dunia korporat.
+                        </p>
+                        <div class="mb-4">
+                            <h4 class="font-semibold text-gray-800 mb-2">Kompetensi:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Marketing</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Finance</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">HRM</span>
+                                <span class="prodi-badge px-3 py-1 rounded-full text-sm font-medium text-orange-700">Entrepreneurship</span>
+                            </div>
+                        </div>
+                        <div class="border-t pt-4">
+                            <p class="text-sm text-gray-600"><strong>Prospek Karir:</strong> Business Analyst, Marketing Staff, HR Officer, Entrepreneur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fasilitas -->
+    <section class="py-20 bg-gradient-to-br from-gray-50 to-orange-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">
+                <span class="gradient-text">Fasilitas Kampus</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card-hover bg-white rounded-2xl shadow-xl overflow-hidden">
+                    <img src="labor.kimia.png" alt="Laboratorium" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-orange-600">Laboratorium Canggih</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            Laboratorium lengkap dengan perangkat terbaru untuk mendukung praktikum dan penelitian mahasiswa di berbagai bidang studi.
+                        </p>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-2xl shadow-xl overflow-hidden">
+                    <img src="lapangan.png" alt="Fasilitas Olahraga" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-orange-600">Fasilitas Olahraga</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            Sarana olahraga lengkap termasuk lapangan basket, futsal, dan gym untuk mendukung kesehatan mahasiswa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendaftaran -->
+    <section id="pendaftaran" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6">
+                <span class="gradient-text">Informasi Pendaftaran</span>
+            </h2>
+            <p class="text-center text-gray-600 text-lg mb-12 max-w-2xl mx-auto">
+                COMING SOON
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                </div></div></section></body></html>
